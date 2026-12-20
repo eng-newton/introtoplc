@@ -123,6 +123,24 @@ This workflow supports practical learning in industrial automation, control engi
 
 ---
 
+## 📸 PLC Program Execution & Monitoring
+
+### 1. Compiled PLC Program
+
+![Compiled PLC Program](./screenshots/compiled_program.png)
+
+### 2. PLC Program Monitoring
+
+![PLC Program Monitoring](./screenshots/program_monitoring.png)
+
+### 3. PLC Program Online
+
+![PLC Program Online](./screenshots/program_online.png)
+
+### 4. PLCSIM Simulation
+
+![PLC PLCSIM Simulation](./screenshots/program_plcsim.png)
+
 ## 🚀 Getting Started
 
 ### Requirements
