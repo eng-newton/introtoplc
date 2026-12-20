@@ -20,7 +20,7 @@ It documents hands-on engineering exercises involving PLC configuration, Ladder 
 
 ---
 
-## 📂 Repository Structure
+<!-- ## 📂 Repository Structure
 
 ```text
 plc-project/
@@ -40,7 +40,7 @@ plc-project/
         ├── factory-floor.png
         ├── simulation-running.png
         └── sensor-configuration.png
-```
+``` -->
 
 ---
 
