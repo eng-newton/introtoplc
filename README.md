@@ -92,37 +92,6 @@ Practical activities include:
 
 #### Simulation Screenshots
 
-**Factory I/O Environment**
-
-![Factory I/O Environment](imgs/factoryio/factory-floor.png)
-
-**Running Simulation**
-
-![Factory I/O Simulation](imgs/factoryio/simulation-running.png)
-
-**Sensor and Actuator Configuration**
-
-![Factory I/O Sensors](imgs/factoryio/sensor-configuration.png)
-
----
-
-## 🔄 PLC & Factory I/O Integration
-
-The projects explore the relationship between PLC control systems and virtual industrial environments.
-
-The intended workflow involves:
-
-1. Designing the industrial automation sequence.
-2. Configuring the PLC hardware in TIA Portal.
-3. Developing the control logic using Ladder Logic.
-4. Connecting the PLC or simulator to Factory I/O.
-5. Testing sensor inputs and actuator outputs.
-6. Observing system behaviour and troubleshooting faults.
-
-This workflow supports practical learning in industrial automation, control engineering, and virtual commissioning.
-
----
-
 ## 📸 PLC Program Execution & Monitoring
 
 ### 1. Compiled PLC Program
@@ -153,6 +122,25 @@ This workflow supports practical learning in industrial automation, control engi
   <img src="./screenshots/program_online.png" width="48%" alt="PLC Program Online"/>
   <img src="./screenshots/program_plcsim.png" width="48%" alt="PLCSIM Simulation"/>
 </p>
+
+---
+
+## 🔄 PLC & Factory I/O Integration
+
+The projects explore the relationship between PLC control systems and virtual industrial environments.
+
+The intended workflow involves:
+
+1. Designing the industrial automation sequence.
+2. Configuring the PLC hardware in TIA Portal.
+3. Developing the control logic using Ladder Logic.
+4. Connecting the PLC or simulator to Factory I/O.
+5. Testing sensor inputs and actuator outputs.
+6. Observing system behaviour and troubleshooting faults.
+
+This workflow supports practical learning in industrial automation, control engineering, and virtual commissioning.
+
+---
 
 ## 🚀 Getting Started
 
